@@ -1,0 +1,23 @@
+gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,"hatchback xanh đậm đỗ bên trái, gần đầu đoạn nhất",0,13,1
+2,Car,"Mercedes đen đỗ bên trái, đuôi cao",0,19,1
+3,Car,Mercedes mui trần đen đỗ bên trái,0,24,1
+4,Truck,"xe buýt phía trước, chạy cùng chiều",0,24,1
+5,Pedestrian,nam áo đen đi sát tường bên trái,0,18,1
+6,Pedestrian,nữ tóc vàng đi cạnh nam áo đen bên trái,0,19,1
+7,Cyclist,nữ đi xe đạp ngược chiều bên trái,0,13,1
+8,Pedestrian,"nam áo polo xanh đậm, nhóm 3 người đi ngược chiều bên phải",0,24,1
+9,Pedestrian,"nam áo đen quần kẻ, giữa nhóm 3 người bên phải",0,24,1
+10,Pedestrian,"nam áo sơ mi kẻ, nhóm 3 người bên phải",0,24,1
+11,Pedestrian,"người áo trắng quần đen bên phải, gần xe ghi hình",0,12,1
+12,Pedestrian,người áo khoác nâu bên phải,0,9,1
+13,Pedestrian,người tóc dài áo nâu bên phải,0,8,1
+14,Pedestrian,nam áo xanh đeo túi bên phải,0,6,1
+15,Pedestrian,người áo nâu ngoài cùng bên phải,0,4,1
+16,Pedestrian,"người áo trắng quần sáng bên phải, phía xa",0,15,1
+17,Car,"hatchback đen đỗ bên trái, xa nhất, thấy đuôi xe",1,24,1
+18,Van,van VW xanh chạy ngược chiều,1,22,1
+19,Pedestrian,người đeo balô xanh đứng sau hatchback đen,8,24,3
+20,Pedestrian,"người áo trắng đứng sau hatchback đen, bên trái người đeo balô",10,24,3
+21,Pedestrian,"người áo tối phía xa bên phải, đi ngược chiều",14,24,4
+22,Pedestrian,"người áo trắng phía xa bên phải, đi ngược chiều",14,23,4
