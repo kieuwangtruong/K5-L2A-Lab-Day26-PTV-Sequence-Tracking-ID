@@ -12,3 +12,4 @@
 | 8 | Frame 8, người áo trắng phía xa (11 điểm) | Ít điểm, không đo được kích thước và vị trí thì làm sao? | Gán; kích thước lấy từ frame thấy rõ, vị trí nội suy theo các frame trước và sau | Kiều Quang Trường |
 | 9 | Frame 13, người đi xe đạp; frame 4, người áo nâu ngoài cùng bên phải | Vật bị cắt ở mép ảnh? | Gán khối theo kích thước thật, đặt `truncated = có` | Kiều Quang Trường |
 | 10 | Mọi frame, xe buýt | Guideline không nêu xe buýt, có tạo lớp mới không? | Không tạo lớp mới; gán `Truck` và `uncertain = có` | Kiều Quang Trường |
+| 11 | Phase 2; `gid` 3 ở frame 6–7, `gid` 16 ở frame 4 và 9 | Vật có dưới 10 điểm LiDAR nhưng nằm giữa một Track thì ngắt hay giữ? | Giữ một Track và một `gid`; khối ở các frame đó là khối nội suy và bật Occluded (`Q`) | Kiều Quang Trường |
